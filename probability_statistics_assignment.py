@@ -5,6 +5,28 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy import stats
 
+plt.rcParams.update({
+    "figure.facecolor": "#f4f7fb",
+    "axes.facecolor": "#ffffff",
+    "axes.edgecolor": "#cbd5e1",
+    "axes.labelcolor": "#334155",
+    "axes.titlecolor": "#0f172a",
+    "axes.titlesize": 13,
+    "axes.titleweight": "bold",
+    "axes.grid": True,
+    "axes.axisbelow": True,
+    "axes.spines.top": False,
+    "axes.spines.right": False,
+    "axes.prop_cycle": plt.cycler(color=[
+        "#2563eb", "#f97316", "#10b981", "#8b5cf6", "#ec4899",
+    ]),
+    "grid.color": "#cbd5e1",
+    "grid.linestyle": ":",
+    "grid.alpha": 0.65,
+    "legend.frameon": False,
+    "lines.linewidth": 2,
+})
+
 # مولد عدد تصادفی با seed ثابت تا نتایج هر بار اجرا یکسان باشند
 rng = np.random.default_rng(seed=42)
 
